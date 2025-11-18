@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { SzoftverzioComponent } from './szoftverzio/szoftverzio.component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
+  imports: [SzoftverzioComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })

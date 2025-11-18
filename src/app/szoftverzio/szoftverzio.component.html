@@ -1,0 +1,44 @@
+<h2>Szoftververziók</h2>
+
+
+<table class="table table-striped">
+    <thead>  
+        <tr>
+            <th>Verzió</th>
+            <th>Dátum</th>
+            <th>Csapat</th>
+            <th>Hibák</th>
+            <th>Új Funkciók</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+        @for (item of szoftverVerziok; track item.verzio){
+            <tr>
+                <td>{{item.verzio}}</td>
+                <td>{{item.datum}}</td>
+                <td>{{item.csapat}}</td>
+                <td>{{item.hibak}}</td>
+                <td>{{item.ujFunkciok}}</td>
+
+                @if(item.hibak > item.ujFunkciok){
+                    <td><i class="bi bi-exclamation-triangle text-info"></i></td>
+                    
+                }
+                @else{
+                    <td></td>
+                }
+            </tr>
+        }
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="3">Összes hiba:</td>
+            <td>{{ osszeg }}</td>
+        </tr>
+    </tfoot>
+
+
+</table>
